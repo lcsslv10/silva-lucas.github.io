@@ -33,7 +33,7 @@
                 <img src="images/lang-en.png" alt="" class="lang-icon" id="lang-icon">
                 <span id="lang-label">EN</span>
             </button>
-            <a href="cv/CV_Lucas_Silva.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Mon CV</a>
+            <a href="docs/CV_Lucas_Silva.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Mon CV</a>
             <a href="#contact" class="btn btn-primary btn-sm">Me contacter</a>
         </div>
     </div>
@@ -49,7 +49,7 @@
                 </div>
                 <h1 class="hero-title">Lucas Silva — Développement logiciel, systèmes &amp; cybersécurité.</h1>
                 <p class="hero-text">
-                    Étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Montpellier. Je développe des applications en Java, PHP et C, et j'administre des environnements Linux orientés réseau et sécurité.
+                    Étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Montpellier, je conçois des applications et projets web en Java, PHP (MVC), C et SQL, tout en développant des projets personnels orientés cybersécurité (administration Linux, scanner de ports, entraînement régulier sur TryHackMe). Habitué aux environnements Git, Docker et JetBrains, je recherche un stage ou une alternance dès avril 2027 dans la région de Montpellier afin de mettre cette double approche développement et sécurité au service de vos projets.
                 </p>
 
                 <div class="hero-actions">
@@ -93,14 +93,40 @@
 
             <div class="projects-grid">
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/Vigil.jpeg">
+                        <img src="images/projets/Vigil.jpeg" alt="Web Audit & Vulnerability Scanner en Java">
+                    </div>
+                    <div class="project-body">
+                        <div>
+                            <div class="project-header">
+                                <h3 class="project-title">Web Audit &amp; Vulnerability Scanner</h3>
+                                <span class="badge-status badge-done">En cours</span>
+                            </div>
+                            <p class="project-desc">
+                                Scanner modulaire d'audit de sécurité web développé en Java (Maven) : client HTTP sécurisé (<code>SafeHttpClient</code>), crawler HTML avec <code>Jsoup</code>, rapports structurés (<code>Finding</code>) et plugins de détection passifs (<code>SecurityHeadersPlugin</code>).
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Maven</span>
+                                <span class="tag">Jsoup</span>
+                                <span class="tag">AppSec</span>
+                            </div>
+                            <a href="https://github.com/lcsslv10/vigil-scanner" target="_blank" rel="noopener" class="project-link">Code source &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-preview" data-gallery="images/projets/alumni.png">
                         <img src="images/projets/alumni.png" alt="Plateforme Alumni IUT Montpellier">
                     </div>
                     <div class="project-body">
                         <div>
                             <div class="project-header">
                                 <h3 class="project-title">Plateforme Alumni — IUT de Montpellier</h3>
-                                <span class="badge-status badge-done">En cours (SAÉ)</span>
+                                <span class="badge-status badge-done">Terminé</span>
                             </div>
                             <p class="project-desc">
                                 Application web multi-rôles développée en équipe : architecture PHP MVC avec PDO, authentification LDAP, gestion des profils anciens étudiants, filtrage d'événements et publication d'offres de stages et d'alternances.
@@ -118,7 +144,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/dominion.png, images/projets/AccueilDominion.png">
                         <img src="images/projets/dominion.png" alt="Dominion SeaSide JavaFX">
                     </div>
                     <div class="project-body">
@@ -143,7 +169,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/homelab.jpg">
                         <img src="images/projets/homelab.jpg" alt="Home Lab Kali Linux et Metasploitable 2">
                     </div>
                     <div class="project-body">
@@ -168,7 +194,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/lamp.jpg">
                         <img src="images/projets/lamp.jpg" alt="Serveur LAMP et messagerie Ubuntu Server">
                     </div>
                     <div class="project-body">
@@ -192,31 +218,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
-                        <img src="images/projets/llm.jpg" alt="Déploiement LLM local sous Linux">
-                    </div>
-                    <div class="project-body">
-                        <div>
-                            <div class="project-header">
-                                <h3 class="project-title">Déploiement d'un LLM en local sous Linux</h3>
-                                <span class="badge-status badge-soon">À venir</span>
-                            </div>
-                            <p class="project-desc">
-                                Installation et exécution d'un modèle de langage open-source en local (via Ollama) sous Kubuntu, sans dépendance cloud, avec exposition d'une API REST locale et interface web dédiée.
-                            </p>
-                        </div>
-                        <div class="project-footer">
-                            <div class="tags">
-                                <span class="tag">Linux</span>
-                                <span class="tag">Ollama / LLM</span>
-                                <span class="tag">API REST</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/scanner.jpg">
                         <img src="images/projets/scanner.jpg" alt="Scan-Detect — Scanner TCP multi-threadé en Java">
                     </div>
                     <div class="project-body">
@@ -242,7 +244,31 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/llm.jpg">
+                        <img src="images/projets/llm.jpg" alt="Déploiement LLM local sous Linux">
+                    </div>
+                    <div class="project-body">
+                        <div>
+                            <div class="project-header">
+                                <h3 class="project-title">Déploiement d'un LLM en local sous Linux</h3>
+                                <span class="badge-status badge-soon">À venir</span>
+                            </div>
+                            <p class="project-desc">
+                                Installation et exécution d'un modèle de langage open-source en local (via Ollama) sous Kubuntu, sans dépendance cloud, avec exposition d'une API REST locale et interface web dédiée.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tags">
+                                <span class="tag">Linux</span>
+                                <span class="tag">Ollama / LLM</span>
+                                <span class="tag">API REST</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-preview" data-gallery="images/projets/logs.jpg">
                         <img src="images/projets/logs.jpg" alt="Analyseur de logs SSH et détection brute-force">
                     </div>
                     <div class="project-body">
@@ -266,7 +292,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/honeypot.jpg">
                         <img src="images/projets/honeypot.jpg" alt="Honeypot SSH et TCP isolé">
                     </div>
                     <div class="project-body">
@@ -460,8 +486,8 @@
 
 <script src="js/nav.js"></script>
 <script src="js/copy-email.js"></script>
+<script src="js/lightbox.js"></script>
 <script src="js/lang.js"></script>
-<!--Script récupéré sur Vanta.js, libre de droits (Licence MIT)-->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
 <script>

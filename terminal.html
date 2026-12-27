@@ -1,10 +1,286 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <title>root@lucas.sh:~#</title>
+    <link rel="stylesheet" href="css/terminal.css">
 </head>
 <body>
-$END$
+
+<canvas id="matrix-canvas"></canvas>
+
+<div class="tui-window">
+    <div class="tui-topbar">
+        <div>
+            <span id="tui-clock">--:--:--</span> (Europe/Paris) |
+            <span class="tui-topbar-links">
+                <a href="index.html">portfolio</a> ·
+                <a href="projets.html">projets</a> ·
+                <a href="competences.html">stack</a>
+            </span>
+        </div>
+        <a href="index.html" class="tui-close" title="Fermer le terminal">✕</a>
+    </div>
+
+    <div class="tui-body">
+        <div class="ascii-banner">
+            ┌─[ LUCAS SILVA // SECURITY &amp; SOFTWARE ENGINEERING ]──────────────────────┐
+            │ HOST: lucas.sh · ENV: Kubuntu Linux 6.8 · SHELL: bash · PRIV: root        │
+            │ STATUS: Stage &amp; Alternance Avril 2027 — Dispo Montpellier &amp; Hérault       │
+            └────────────────────────────────────────────[ ACCESS GRANTED // READY ]────┘
+        </div>
+
+        <div class="prompt-line">
+            <span class="prompt-user">root@lucas.sh</span>
+            <span class="prompt-path">:~#</span>
+            <span class="prompt-cmd">glow about_me.md</span>
+        </div>
+
+        <div class="glow-box">
+            <span class="glow-filename">about_me.md</span>
+            <div class="about-header">
+                <img src="images/pdpLucas.jpg" alt="Lucas Silva" class="about-avatar">
+                <div>
+                    <div class="about-name">Lucas Silva</div>
+                    <div class="about-bio">2e année BUT Informatique — Dev Java/PHP/C &amp; Cybersécurité</div>
+                    <div class="about-loc">Montpellier / Saint-Pargoire (you can often find me on TryHackMe or Kubuntu!)</div>
+                </div>
+            </div>
+
+            <div class="md-h2">## active_projects</div>
+
+            <div class="proj-row">
+                <a href="https://github.com/lcsslv10" target="_blank" rel="noopener">Vigil-Project</a>
+                <div>
+                    Modular web vulnerability scanner in Java (SafeHttpClient, Jsoup crawler, passive plugins).
+                    <span class="proj-tags">
+                        <span class="mini-badge">Java</span>
+                        <span class="mini-badge">Maven</span>
+                        <span class="mini-badge">Jsoup</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="proj-row">
+                <a href="https://github.com/lcsslv10/Scan-Detect" target="_blank" rel="noopener">Scan-Detect</a>
+                <div>
+                    Multi-threaded TCP port scanner &amp; /24 host discovery tool with dark Swing GUI.
+                    <span class="proj-tags">
+                        <span class="mini-badge">ExecutorService</span>
+                        <span class="mini-badge">Sockets</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="proj-row">
+                <a href="https://github.com/lcsslv10/homelab" target="_blank" rel="noopener">Cyber-Homelab</a>
+                <div>
+                    Isolated VirtualBox lab (Kali Linux &amp; Metasploitable 2) for recon, exploitation &amp; patching.
+                    <span class="proj-tags">
+                        <span class="mini-badge">Kali</span>
+                        <span class="mini-badge">Nmap</span>
+                        <span class="mini-badge">Metasploit</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="prompt-line">
+            <span class="prompt-user">root@lucas.sh</span>
+            <span class="prompt-path">:~#</span>
+            <span class="prompt-cmd">./socials.sh</span>
+        </div>
+
+        <div class="socials-list">
+            <div class="social-item">
+                <span class="social-tag">[gh]</span>
+                <a href="https://github.com/lcsslv10" target="_blank" rel="noopener">github.com/lcsslv10</a>
+                <span class="status-idle">[ Online ]</span>
+            </div>
+            <div class="social-item">
+                <span class="social-tag">[thm]</span>
+                <a href="https://tryhackme.com/p/lucasslv" target="_blank" rel="noopener">tryhackme.com/p/lucasslv</a>
+            </div>
+            <div class="social-item">
+                <span class="social-tag">[in]</span>
+                <a href="https://www.linkedin.com/in/lucas-silva-329757350/" target="_blank" rel="noopener">Lucas Silva — LinkedIn</a>
+            </div>
+            <div class="social-item">
+                <span class="social-tag">[mail]</span>
+                <a href="mailto:lucas.silva@etu.umontpellier.fr">lucas.silva@etu.umontpellier.fr</a>
+            </div>
+        </div>
+
+        <div class="discord-card">
+            <div class="discord-info">
+                <img src="images/logo.png" alt="Lab">
+                <div>
+                    <div style="font-weight: 700; color: var(--text);">Stage / Alternance — Avril 2027</div>
+                    <div style="font-size: 11.5px; color: var(--green);">● Disponible · Montpellier &amp; Hérault</div>
+                </div>
+            </div>
+            <a href="docs/CV_Lucas_Silva.pdf" target="_blank" rel="noopener" class="discord-join">CV.pdf</a>
+        </div>
+
+        <div class="interactive-area">
+            <div style="color: var(--dim); font-size: 12px; margin-bottom: 0.6rem;">
+                Tape <span style="color: var(--amber);">help</span> pour voir les commandes disponibles (scan, matrix, neofetch, whoami, clear, exit...)
+            </div>
+            <div class="cli-output" id="cli-output"></div>
+            <div class="cli-input-row">
+                <span class="prompt-user">root@lucas.sh</span>
+                <span class="prompt-path">:~#</span>
+                <input type="text" class="cli-input" id="cli-input" autocomplete="off" spellcheck="false" autofocus>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="buttons-88x31">
+    <span class="btn-88" style="background:#091e36; color:#00f0ff;">JAVA 21</span>
+    <span class="btn-88" style="background:#08241a; color:#00ff66;">KUBUNTU</span>
+    <span class="btn-88" style="background:#221500; color:#ffb700;">TRYHACKME</span>
+    <span class="btn-88" style="background:#0b1928; color:#a1c0d6;">KALI LINUX</span>
+    <span class="btn-88" style="background:#131c26; color:#c5d7e6;">PHP MVC</span>
+    <span class="btn-88" style="background:#2c1100; color:#ff8400;">NMAP / TCP</span>
+    <span class="btn-88" style="background:#031b2b; color:#00f0ff;">DOCKER</span>
+    <span class="btn-88" style="background:#0b2114; color:#00ff66;">POSIX C</span>
+    <span class="btn-88" style="background:#1a112c; color:#b280ff;">ORACLE SQL</span>
+    <span class="btn-88" style="background:#081c24; color:#00f0ff;">GIT / SSH</span>
+</div>
+
+<div class="spotify-widget" id="spotify-widget">
+    <div class="spotify-bar">
+        <span>● Active Workstation</span>
+        <button type="button" class="tui-close" onclick="document.getElementById('spotify-widget').style.display='none'">✕</button>
+    </div>
+    <div class="spotify-body">
+        Developing <strong>Vigil Web Scanner</strong> in IntelliJ IDEA on Kubuntu.
+    </div>
+</div>
+
+<script>
+    const clockEl = document.getElementById("tui-clock");
+    const updateClock = () => {
+        const now = new Date();
+        clockEl.textContent = now.toLocaleTimeString("fr-FR", { hour12: false });
+    };
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    const outputEl = document.getElementById("cli-output");
+    const inputEl = document.getElementById("cli-input");
+    const canvas = document.getElementById("matrix-canvas");
+    let matrixInterval = null;
+
+    const printLine = (html) => {
+        const div = document.createElement("div");
+        div.innerHTML = html;
+        outputEl.appendChild(div);
+        window.scrollTo(0, document.body.scrollHeight);
+    };
+
+    const stopMatrix = () => {
+        if (!matrixInterval) return false;
+        clearInterval(matrixInterval);
+        matrixInterval = null;
+        canvas.style.display = "none";
+        printLine(`<span style="color:var(--dim)">Matrix mode: OFF</span>`);
+        inputEl.focus();
+        return true;
+    };
+
+    const toggleMatrix = () => {
+        if (stopMatrix()) return "";
+        canvas.style.display = "block";
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        const ctx = canvas.getContext("2d");
+        const cols = Math.floor(canvas.width / 16);
+        const drops = Array(cols).fill(1);
+        matrixInterval = setInterval(() => {
+            ctx.fillStyle = "rgba(3, 6, 10, 0.08)";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = "#00ff66";
+            ctx.font = "14px monospace";
+            drops.forEach((y, i) => {
+                const char = String.fromCharCode(0x30A0 + Math.random() * 96);
+                ctx.fillText(char, i * 16, y * 16);
+                if (y * 16 > canvas.height && Math.random() > 0.975) drops[i] = 0;
+                drops[i]++;
+            });
+        }, 45);
+        inputEl.focus();
+        return "Matrix mode: ON (appuie sur Échap ou tape 'matrix' pour arrêter)";
+    };
+
+    const commands = {
+        help: () => `Commandes disponibles :
+  <span style="color:var(--cyan)">whoami</span>     — Profil rapide
+  <span style="color:var(--cyan)">neofetch</span>   — Config système &amp; environnement
+  <span style="color:var(--cyan)">scan</span>       — Démo d'audit HTTP (Vigil Project)
+  <span style="color:var(--cyan)">matrix</span>     — Activer/désactiver l'effet Matrix
+  <span style="color:var(--cyan)">cv</span>         — Ouvrir le CV PDF
+  <span style="color:var(--cyan)">clear</span>      — Nettoyer le terminal
+  <span style="color:var(--cyan)">exit</span>       — Retourner au portfolio classique`,
+        whoami: () => "lucas — Étudiant 2e année BUT Informatique @ IUT Montpellier | Dev &amp; Cybersécurité",
+        neofetch: () => `<pre style="color:var(--cyan); margin:0; font-family:inherit;">
+  OS: Kubuntu Linux x86_64 (Dual-boot)
+  Host: Ryzen 5 5600X / 32GB DDR4
+  Shell: bash / lucas.sh
+  IDE: IntelliJ IDEA, PhpStorm, RustRover, PyCharm, CLion
+  Lab: VirtualBox (Kali Linux + Metasploitable 2)
+  Target: Stage / Alternance Avril 2027</pre>`,
+        scan: () => {
+            setTimeout(() => printLine(`<span style="color:var(--green)">[PASS]</span> Strict-Transport-Security  — HSTS actif`), 250);
+            setTimeout(() => printLine(`<span style="color:var(--green)">[PASS]</span> X-Content-Type-Options     — nosniff`), 500);
+            setTimeout(() => printLine(`<span style="color:var(--amber)">[WARN]</span> Content-Security-Policy    — Recommandé en production`), 750);
+            return "Exécution de Vigil SecurityHeadersPlugin sur cible de démo...";
+        },
+        matrix: () => toggleMatrix(),
+        cv: () => {
+            window.open("docs/CV_Lucas_Silva.pdf", "_blank");
+            return "Ouverture de docs/CV_Lucas_Silva.pdf...";
+        },
+        clear: () => {
+            outputEl.innerHTML = "";
+            return "";
+        },
+        exit: () => {
+            window.location.href = "index.html";
+            return "Déconnexion...";
+        }
+    };
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && matrixInterval) {
+            stopMatrix();
+        }
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!e.target.closest("a, button, input")) {
+            inputEl.focus();
+        }
+    });
+
+    inputEl.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter") return;
+        const raw = inputEl.value.trim();
+        inputEl.value = "";
+        if (!raw) return;
+
+        printLine(`<span class="prompt-user">root@lucas.sh</span> <span class="prompt-path">:~#</span> ${raw}`);
+        const cmd = raw.toLowerCase();
+        if (commands[cmd]) {
+            const res = commands[cmd]();
+            if (res) printLine(`<div style="color:var(--text); white-space:pre-wrap;">${res}</div>`);
+        } else {
+            printLine(`<span style="color:#d9383a">bash: ${raw}: command not found</span> (tape <span style="color:var(--amber)">help</span>)`);
+        }
+    });
+</script>
 </body>
 </html>

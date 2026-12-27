@@ -33,7 +33,7 @@
                 <img src="images/lang-en.png" alt="" class="lang-icon" id="lang-icon">
                 <span id="lang-label">EN</span>
             </button>
-            <a href="cv/CV_Lucas_Silva.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Mon CV</a>
+            <a href="docs/CV_Lucas_Silva.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Mon CV</a>
             <a href="index.html#contact" class="btn btn-primary btn-sm">Me contacter</a>
         </div>
     </div>
@@ -45,7 +45,7 @@
             <span class="page-eyebrow">Projets</span>
             <h1 class="page-title">Ce que j'ai réalisé</h1>
             <p class="page-lead">
-                Projets universitaires en BUT Informatique, travaux personnels en cybersécurité et développement, ainsi que mes prochains chantiers techniques.
+                Projets universitaires en BUT Informatique, travaux personnels en cybersécurité et développement, ainsi que mes prochains chantiers techniques. Cliquez sur un aperçu pour l'agrandir.
             </p>
         </div>
     </section>
@@ -54,7 +54,34 @@
         <div class="container">
             <div class="projects-grid">
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/Vigil.jpeg">
+                        <img src="images/projets/Vigil.jpeg" alt="Vigil — Web Audit &amp; Vulnerability Scanner">
+                    </div>
+                    <div class="project-body">
+                        <div>
+                            <p class="project-meta">Cybersécurité &amp; AppSec · Projet personnel</p>
+                            <div class="project-header">
+                                <h2 class="project-title">Vigil — Web Audit &amp; Vulnerability Scanner</h2>
+                                <span class="badge-status badge-done">En cours</span>
+                            </div>
+                            <p class="project-desc">
+                                Scanner modulaire d'audit de sécurité web développé en Java (Maven) : client HTTP sécurisé (<code>SafeHttpClient</code>), crawler HTML avec <code>Jsoup</code>, système de rapports structurés (<code>Finding</code>) et architecture à plugins passifs comme <code>SecurityHeadersPlugin</code>.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Maven</span>
+                                <span class="tag">Jsoup</span>
+                                <span class="tag">AppSec</span>
+                            </div>
+                            <a href="https://github.com/lcsslv10/vigil-scanner" target="_blank" rel="noopener" class="project-link">Voir sur GitHub &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-preview" data-gallery="images/projets/homelab.jpg">
                         <img src="images/projets/homelab.jpg" alt="Homelab Kali Linux et Metasploitable 2">
                     </div>
                     <div class="project-body">
@@ -82,7 +109,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/dominion.png, images/projets/AccueilDominion.png">
                         <img src="images/projets/dominion.png" alt="Dominion IHM JavaFX">
                     </div>
                     <div class="project-body">
@@ -109,7 +136,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/scanner.jpg">
                         <img src="images/projets/scanner.jpg" alt="Scan et Detect Java">
                     </div>
                     <div class="project-body">
@@ -136,7 +163,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/alumni.png">
                         <img src="images/projets/alumni.png" alt="Plateforme Alumni IUT Montpellier">
                     </div>
                     <div class="project-body">
@@ -144,7 +171,7 @@
                             <p class="project-meta">Développement Web · SAÉ 2<sup>e</sup> année</p>
                             <div class="project-header">
                                 <h2 class="project-title">Plateforme Alumni — IUT de Montpellier</h2>
-                                <span class="badge-status badge-done">En cours</span>
+                                <span class="badge-status badge-done">Terminé</span>
                             </div>
                             <p class="project-desc">
                                 Application web multi-rôles développée en équipe : architecture PHP MVC avec PDO, authentification LDAP, gestion des profils anciens étudiants, filtrage d'événements et publication d'offres de stages et d'alternances.
@@ -162,7 +189,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/lamp.jpg">
                         <img src="images/projets/lamp.jpg" alt="Serveur LAMP et messagerie Ubuntu Server">
                     </div>
                     <div class="project-body">
@@ -188,7 +215,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/llm.jpg">
                         <img src="images/projets/llm.jpg" alt="LLM en local sous Linux">
                     </div>
                     <div class="project-body">
@@ -213,7 +240,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/logs.jpg">
                         <img src="images/projets/logs.jpg" alt="Analyseur de logs SSH">
                     </div>
                     <div class="project-body">
@@ -238,7 +265,7 @@
                 </article>
 
                 <article class="project-card">
-                    <div class="project-preview">
+                    <div class="project-preview" data-gallery="images/projets/honeypot.jpg">
                         <img src="images/projets/honeypot.jpg" alt="Honeypot SSH TCP">
                     </div>
                     <div class="project-body">
@@ -308,6 +335,7 @@
 </footer>
 
 <script src="js/nav.js"></script>
+<script src="js/lightbox.js"></script>
 <script src="js/lang.js"></script>
 </body>
 </html>
